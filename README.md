@@ -7,7 +7,7 @@
 - 💛​ Project Management
 - 💚​ Educator & Content Moderator
 - 🩵 Focus on: community live digital​
-- 💙 ​Cozy gamer and "coworker friends
+- 💙 ​Cozy gamer and "coworker" friends
 - 💜​ Proud mod of the Twitch Moderators Club
 - ⚔️​ Bleed Purple and Purple Heart mod around IT/DE/NL/US communities
 - 🛠️ "​The community doesn't remember your policies.They remember how you made them feel." My quote 
